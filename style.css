@@ -13,3 +13,4 @@ nav{margin-top:2.5rem;padding-top:.5rem;border-top:1px solid #E9E7E2}nav a{displ
 .pied{color:#5F5D58;font-size:.875rem}
 .accueil{margin-bottom:2rem}.accueil h1{margin:0 0 1.25rem}.accueil img{display:block;width:100%;height:auto;border-radius:20px}.accueil p{margin:0}
 .marque{margin:-.75rem 0 1.25rem}.marque a{display:inline-flex;align-items:center;gap:.65rem;min-height:48px;color:#1A1A18;font-weight:700;text-decoration:none}.marque img{flex:none}
+.cadre{padding:.75rem 1rem;border:1.5px solid #17703C;border-radius:12px;background:#DBF0E3}.cadre.r{border-color:#C2371F;background:#FBE9E6}
